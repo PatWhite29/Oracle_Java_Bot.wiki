@@ -46,11 +46,11 @@ Haz clic en **Agregar miembro** e ingresa el email del usuario registrado. El mi
 
 ---
 
-## 4. Vincular tu cuenta con Telegram (Chuva Bot)
+## 4. Vincular tu cuenta con Telegram (Kairo Bot)
 
 Si quieres gestionar tareas desde Telegram, debes vincular tu cuenta una sola vez.
 
-1. Abre Telegram y busca **Chuva Bot**
+1. Abre Telegram y busca **Kairo Bot**
 2. Envía el comando:
    ```
    /login tu@email.com tuContraseña
@@ -105,5 +105,5 @@ Al finalizar el período, el manager cierra el sprint desde la sección **Sprint
 
 - [Conceptos Clave](Conceptos-Clave) — Entiende el modelo de datos y las reglas del sistema
 - [Portal Web](Portal-Web) — Guía completa de la interfaz
-- [Bot de Telegram — Chuva Bot](Bot-de-Telegram) — Gestiona todo desde Telegram
+- [Bot de Telegram — Kairo Bot](Bot-de-Telegram) — Gestiona todo desde Telegram
 - [Dashboard y Métricas](Dashboard-y-Metricas) — Interpreta el rendimiento del equipo

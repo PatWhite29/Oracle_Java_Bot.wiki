@@ -23,12 +23,12 @@
 
 ## ¿Qué es Kairo?
 
-Kairo es un sistema de gestión de tareas y proyectos para equipos de desarrollo. Combina un portal web, un bot de Telegram (**Chuva Bot**) y una API REST para que los equipos planifiquen sprints, registren avances y midan su rendimiento — todo en un solo lugar.
+Kairo es un sistema de gestión de tareas y proyectos para equipos de desarrollo. Combina un portal web, un bot de Telegram (**Kairo Bot**) y una API REST para que los equipos planifiquen sprints, registren avances y midan su rendimiento — todo en un solo lugar.
 
 | Componente | Para qué sirve |
 |---|---|
 | **Portal Web** | Crear y gestionar proyectos, sprints, tareas y miembros desde el navegador |
-| **Chuva Bot** | Consultar y actualizar tareas directamente desde Telegram con comandos o lenguaje natural |
+| **Kairo Bot** | Consultar y actualizar tareas directamente desde Telegram con comandos o lenguaje natural |
 | **API REST** | Integrar Kairo con herramientas externas o automatizar flujos |
 
 ---
@@ -87,7 +87,7 @@ Sigue estos pasos para lograr tu primer resultado sin configuración avanzada.
 
 ### Soy miembro del equipo y quiero gestionar mis tareas
 → [Portal Web](Portal-Web) — sección "Tareas y Kanban".  
-→ [Bot de Telegram — Chuva Bot](Bot-de-Telegram) — si prefieres operar desde Telegram.
+→ [Bot de Telegram — Kairo Bot](Bot-de-Telegram) — si prefieres operar desde Telegram.
 
 ### Soy manager y quiero planificar y hacer seguimiento del equipo
 → [Gestión de Sprints](Gestion-de-Sprints) — ciclo de vida completo del sprint.  
@@ -113,7 +113,7 @@ Kairo
 │   ├── Miembros              → gestionar el equipo del proyecto
 │   ├── Dashboard             → métricas y gráficas del sprint
 │   └── Perfil                → datos personales y configuración
-├── Chuva Bot (Telegram)
+├── Kairo Bot (Telegram Bot)
 │   ├── Consultar tareas      → /mytasks, /task <id>
 │   ├── Actualizar estado     → /done <id>, /start <id>
 │   └── Lenguaje natural      → "¿cuáles son mis tareas de hoy?"
@@ -198,7 +198,7 @@ Para actualizar el estado de una tarea:
 
 ### Vincular tu cuenta con Telegram
 
-1. Abre Telegram y busca **@ChuvaBot** (o el alias configurado por tu equipo).
+1. Abre Telegram y busca **@KairoBot** (o el alias configurado por tu equipo).
 2. Inicia una conversación privada con el bot.
 3. Envía el comando:
    ```
@@ -258,7 +258,7 @@ A partir de este momento puedes usar todos los comandos del bot y recibirás not
 | `PLANNING` | Estado de un sprint antes de ser activado |
 | `ACTIVE` | Sprint en curso (solo uno por proyecto) |
 | `CLOSED` | Sprint finalizado, en modo solo lectura |
-| **Chuva Bot** | Bot de Telegram integrado con Kairo para operar sin abrir el portal |
+| **Kairo Bot** | Bot de Telegram integrado con Kairo para operar sin abrir el portal |
 | **Dashboard** | Vista de métricas y gráficas del sprint activo o cerrado |
 
 > Para definiciones más detalladas, consulta [Conceptos Clave](Conceptos-Clave).
@@ -300,7 +300,7 @@ A partir de este momento puedes usar todos los comandos del bot y recibirás not
 | Modelo conceptual del sistema | [Conceptos Clave](Conceptos-Clave) |
 | Guía del portal web | [Portal Web](Portal-Web) |
 | Gestión de sprints | [Gestión de Sprints](Gestion-de-Sprints) |
-| Bot de Telegram | [Bot de Telegram — Chuva Bot](Bot-de-Telegram) |
+| Bot de Telegram | [Bot de Telegram — Kairo Bot](Bot-de-Telegram) |
 | Métricas y dashboard | [Dashboard y Métricas](Dashboard-y-Metricas) |
 | Roles y permisos | [Permisos y Roles](Permisos-y-Roles) |
 | Referencia de API | [Referencia de API](Referencia-de-API) |

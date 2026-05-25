@@ -46,7 +46,7 @@ El **manager** del proyecto puede cambiar el estado de cualquier tarea. Un **mie
 
 ---
 
-## Bot de Telegram (Chuva Bot)
+## Bot de Telegram (Kairo Bot)
 
 **¿El bot no responde mis mensajes en lenguaje natural. ¿Qué ocurre?**
 El NLU (procesamiento de lenguaje natural) requiere que el servidor tenga configurada la variable `ANTHROPIC_API_KEY`. Si no está configurada, los mensajes sin `/` reciben una respuesta genérica. Los comandos con `/` siempre funcionan independientemente.

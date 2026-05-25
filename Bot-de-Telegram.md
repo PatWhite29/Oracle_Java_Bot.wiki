@@ -1,6 +1,6 @@
-# Bot de Telegram — Chuva Bot
+# Bot de Telegram — Kairo Bot
 
-Chuva Bot es el componente de Telegram de Kairo. Está integrado directamente en el sistema — cualquier cambio que hagas desde el bot se refleja en tiempo real en el portal web, y viceversa. No es una herramienta externa: comparte la misma base de datos y lógica de negocio que el portal.
+Kairo Bot es el componente de Telegram de Kairo. Está integrado directamente en el sistema — cualquier cambio que hagas desde el bot se refleja en tiempo real en el portal web, y viceversa. No es una herramienta externa: comparte la misma base de datos y lógica de negocio que el portal.
 
 ---
 
@@ -8,7 +8,7 @@ Chuva Bot es el componente de Telegram de Kairo. Está integrado directamente en
 
 Antes de usar el bot, debes vincular tu cuenta de Kairo con tu cuenta de Telegram. Esto se hace **una sola vez**.
 
-1. Abre Telegram y busca **Chuva Bot**
+1. Abre Telegram y busca **Kairo Bot**
 2. Envía el siguiente comando:
    ```
    /login tu@email.com tuContraseña
@@ -54,7 +54,7 @@ Los estados válidos son: `TODO`, `IN_PROGRESS`, `BLOCKED`, `DONE`
 
 ## Lenguaje natural
 
-No necesitas memorizar los comandos exactos. Chuva Bot entiende mensajes en lenguaje natural gracias a su integración con Claude API.
+No necesitas memorizar los comandos exactos. Kairo Bot entiende mensajes en lenguaje natural gracias a su integración con Claude API.
 
 ### Ejemplos
 
@@ -87,7 +87,7 @@ Si el bot entiende tu intención pero le falta información, responde con un men
 
 ## Notificaciones automáticas
 
-Chuva Bot envía notificaciones proactivas en los siguientes eventos:
+Kairo Bot envía notificaciones proactivas en los siguientes eventos:
 
 | Evento | Quién recibe |
 |---|---|

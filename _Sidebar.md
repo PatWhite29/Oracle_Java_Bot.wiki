@@ -15,7 +15,7 @@
 ### Guías de uso
 - [Portal Web](Portal-Web)
 - [Gestión de Sprints](Gestion-de-Sprints)
-- [Bot de Telegram — Chuva Bot](Bot-de-Telegram)
+- [Bot de Telegram — Kairo Bot](Bot-de-Telegram)
 - [Dashboard y Métricas](Dashboard-y-Metricas)
 
 ---
