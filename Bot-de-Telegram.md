@@ -15,9 +15,11 @@ Antes de usar el bot, debes vincular tu cuenta de Kairo con tu cuenta de Telegra
    ```
 3. El bot confirmará la vinculación con un mensaje de bienvenida
 
-> ⚠️ El comando `/login` maneja credenciales directamente. Úsalo **solo en una conversación privada** con el bot, nunca en grupos o canales.
+> [!WARNING]
+> El comando `/login` maneja credenciales directamente. Úsalo **solo en una conversación privada** con el bot, nunca en grupos o canales.
 
-> 💡 Si cambias tu contraseña en el portal, deberás hacer `/login` nuevamente para re-vincular.
+> [!NOTE]
+> Si cambias tu contraseña en el portal, deberás hacer `/login` nuevamente para re-vincular.
 
 ---
 
@@ -41,7 +43,8 @@ Antes de usar el bot, debes vincular tu cuenta de Kairo con tu cuenta de Telegra
 
 Los estados válidos son: `TODO`, `IN_PROGRESS`, `BLOCKED`, `DONE`
 
-> ⚠️ Si el nuevo estado es `DONE`, las **horas reales son obligatorias**. Ejemplo:
+> [!WARNING]
+> Si el nuevo estado es `DONE`, las **horas reales son obligatorias**. Ejemplo:
 > ```
 > /task_status 5 DONE 3.5
 > ```
@@ -77,7 +80,8 @@ Si el bot entiende tu intención pero le falta información, responde con un men
 | No entiende el estado | "No identifiqué el nuevo estado. Los estados válidos son: TODO, IN_PROGRESS, BLOCKED, DONE." |
 | No entiende el mensaje | "No entendí tu mensaje. Escribe /help para ver los comandos disponibles." |
 
-> 💡 El comando `/login` **no** está disponible en lenguaje natural por razones de seguridad.
+> [!NOTE]
+> El comando `/login` **no** está disponible en lenguaje natural por razones de seguridad.
 
 ---
 
@@ -93,7 +97,8 @@ Chuva Bot envía notificaciones proactivas en los siguientes eventos:
 
 Las notificaciones se envían como mensajes directos del bot a tu chat privado. Si una notificación falla, el sistema la reintenta automáticamente.
 
-> ⚠️ Para recibir notificaciones debes tener tu cuenta vinculada con `/login`. Sin vinculación, las notificaciones no pueden entregarse.
+> [!WARNING]
+> Para recibir notificaciones debes tener tu cuenta vinculada con `/login`. Sin vinculación, las notificaciones no pueden entregarse.
 
 ---
 

@@ -16,7 +16,8 @@ PLANNING → ACTIVE → CLOSED
 | ACTIVE → CLOSED | Manager | Ninguna condición adicional |
 | PLANNING → CLOSED | Manager | Se puede cerrar un sprint sin activarlo |
 
-> ⚠️ Un sprint en estado **CLOSED** no puede reabrirse. Esta restricción existe para preservar la integridad de las métricas históricas (velocidad, eficiencia, burn-down).
+> [!WARNING]
+> Un sprint en estado **CLOSED** no puede reabrirse. Esta restricción existe para preservar la integridad de las métricas históricas (velocidad, eficiencia, burn-down).
 
 ---
 
@@ -31,7 +32,8 @@ Desde la sección **Sprints** del proyecto, haz clic en **Crear sprint**:
 | Fecha de fin | Sí | Define el deadline del sprint |
 | Objetivo | No | Descripción del enfoque del sprint — buena práctica incluirlo |
 
-> 💡 Puedes tener múltiples sprints en estado `PLANNING` al mismo tiempo. Esto permite planificar con anticipación sin bloquear el sprint en curso.
+> [!TIP]
+> Puedes tener múltiples sprints en estado `PLANNING` al mismo tiempo. Esto permite planificar con anticipación sin bloquear el sprint en curso.
 
 ---
 
@@ -45,7 +47,8 @@ Para activar un sprint que está en `PLANNING`:
 
 El sistema rechazará la activación si ya existe otro sprint `ACTIVE` en el proyecto. Primero debes cerrar el sprint activo.
 
-> ⚠️ Solo puede haber **un sprint ACTIVE por proyecto** en cualquier momento.
+> [!WARNING]
+> Solo puede haber **un sprint ACTIVE por proyecto** en cualquier momento.
 
 ---
 
@@ -57,7 +60,8 @@ Las tareas se asocian a un sprint al crearlas (campo "Sprint") o moviéndolas de
 ### Mover tareas entre sprints
 Una tarea puede moverse de un sprint a otro, o al backlog, en cualquier momento — excepto si el sprint de destino está `CLOSED`.
 
-> 💡 Mover tareas entre sprints queda registrado en el **historial de actividad** de la tarea con el tipo `SPRINT_CHANGE`.
+> [!NOTE]
+> Mover tareas entre sprints queda registrado en el **historial de actividad** de la tarea con el tipo `SPRINT_CHANGE`.
 
 ### Tareas en sprint cerrado
 Cuando se cierra un sprint, sus tareas pasan a **solo lectura**. La única operación permitida es moverlas a otro sprint o al backlog.
@@ -110,6 +114,7 @@ Los sprints cerrados alimentan los widgets históricos:
 - **Efficiency**: comparación SP vs horas por miembro
 - **Avg Hours per Story Point**: calibración de estimaciones
 
-> 💡 Un sprint sin tareas `DONE` contribuye con 0 SP a la velocidad. Esto es correcto y esperado — refleja la realidad del sprint.
+> [!NOTE]
+> Un sprint sin tareas `DONE` contribuye con 0 SP a la velocidad. Esto es correcto y esperado — refleja la realidad del sprint.
 
 Ver detalles en [Dashboard y Métricas](Dashboard-y-Metricas).

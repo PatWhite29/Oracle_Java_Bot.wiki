@@ -2,7 +2,8 @@
 
 El dashboard de Kairo proporciona una vista de rendimiento del equipo en tiempo real. Está disponible para todos los participantes del proyecto (managers y miembros). Contiene 9 widgets que cubren el estado del sprint activo, tendencias históricas y distribución de trabajo.
 
-> 💡 La mayoría de los widgets del dashboard se basan en el **sprint activo**. Si el proyecto no tiene un sprint en estado `ACTIVE`, algunos widgets mostrarán datos vacíos o un mensaje indicándolo.
+> [!NOTE]
+> La mayoría de los widgets del dashboard se basan en el **sprint activo**. Si el proyecto no tiene un sprint en estado `ACTIVE`, algunos widgets mostrarán datos vacíos o un mensaje indicándolo.
 
 ---
 
@@ -29,7 +30,8 @@ El dashboard de Kairo proporciona una vista de rendimiento del equipo en tiempo 
 
 **Cómo interpretarlo:** La velocidad del equipo es el promedio de SP completados por sprint. Úsala para estimar cuánto trabajo cabe en el próximo sprint. Una tendencia decreciente puede indicar deuda técnica acumulada o problemas de estimación.
 
-> ⚠️ Solo los sprints **cerrados** aparecen en el gráfico de velocidad. El sprint activo no se incluye.
+> [!WARNING]
+> Solo los sprints **cerrados** aparecen en el gráfico de velocidad. El sprint activo no se incluye.
 
 ---
 
@@ -42,7 +44,8 @@ El dashboard de Kairo proporciona una vista de rendimiento del equipo en tiempo 
 
 **Cómo interpretarlo:** Permite identificar si las estimaciones de story points están alineadas con el esfuerzo real. Un miembro con muchas horas pero pocos SP puede estar enfrentando tareas más complejas de lo estimado.
 
-> 💡 Este widget requiere que las tareas marcadas como DONE tengan sus horas reales registradas. Sin ese dato, el gráfico estará incompleto.
+> [!NOTE]
+> Este widget requiere que las tareas marcadas como DONE tengan sus horas reales registradas. Sin ese dato, el gráfico estará incompleto.
 
 ---
 
@@ -94,7 +97,8 @@ El dashboard de Kairo proporciona una vista de rendimiento del equipo en tiempo 
 
 **Cómo interpretarlo:** Las tareas bloqueadas son fricción activa en el sprint. Un tiempo de bloqueo largo indica que el impedimento no se está resolviendo.
 
-> 💡 Cuando una tarea se marca como BLOCKED, el sistema envía automáticamente una notificación al manager del proyecto vía Telegram.
+> [!NOTE]
+> Cuando una tarea se marca como BLOCKED, el sistema envía automáticamente una notificación al manager del proyecto vía Telegram.
 
 ---
 

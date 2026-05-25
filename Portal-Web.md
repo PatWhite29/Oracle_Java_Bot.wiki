@@ -71,7 +71,8 @@ Al hacer clic en cualquier tarea (en Kanban o Lista) se abre el panel de detalle
 - **Historial de actividad**: comentarios, cambios de estado, movimientos entre sprints — en orden cronológico
 - **Agregar comentario**: campo de texto para dejar una nota en la tarea
 
-> 💡 El historial de actividad es inmutable. Una vez registrado, no puede editarse ni borrarse.
+> [!NOTE]
+> El historial de actividad es inmutable. Una vez registrado, no puede editarse ni borrarse.
 
 ---
 
@@ -89,7 +90,8 @@ Lista todos los sprints del proyecto con sus estados y fechas. El sprint activo 
 
 Al hacer clic en un sprint puedes ver sus tareas, el objetivo, las fechas y un resumen de estadísticas.
 
-> ⚠️ Un sprint cerrado no puede reabrirse. Las tareas en sprints cerrados son de **solo lectura** — la única operación permitida es moverlas a otro sprint o al backlog.
+> [!WARNING]
+> Un sprint cerrado no puede reabrirse. Las tareas en sprints cerrados son de **solo lectura** — la única operación permitida es moverlas a otro sprint o al backlog.
 
 ---
 
@@ -110,7 +112,8 @@ Lista los integrantes del proyecto con nombre y email. El manager está identifi
 - **Agregar miembro**: el manager puede agregar a cualquier usuario registrado en Kairo usando su email.
 - **Remover miembro**: el manager puede remover miembros en cualquier momento. Sus tareas asignadas permanecen, pero el usuario pierde acceso al proyecto.
 
-> ⚠️ Solo el manager puede gestionar miembros. Los miembros regulares ven la lista pero no pueden modificarla.
+> [!WARNING]
+> Solo el manager puede gestionar miembros. Los miembros regulares ven la lista pero no pueden modificarla.
 
 ---
 
@@ -138,4 +141,5 @@ Ver la descripción completa de cada widget en [Dashboard y Métricas](Dashboard
 
 Accesible desde la parte inferior de la barra lateral. Permite ver y editar tu nombre completo y email.
 
-> 💡 Cambiar tu email actualiza también las credenciales de acceso al portal y al bot de Telegram.
+> [!NOTE]
+> Cambiar tu email actualiza también las credenciales de acceso al portal y al bot de Telegram.

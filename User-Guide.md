@@ -306,3 +306,30 @@ A partir de este momento puedes usar todos los comandos del bot y recibirás not
 | Referencia de API | [Referencia de API](Referencia-de-API) |
 | Preguntas frecuentes | [Preguntas Frecuentes](Preguntas-Frecuentes) |
 | Historial de cambios | [Releases en GitHub](https://github.com/PatWhite29/Oracle_Java_Bot/releases) |
+
+---
+
+## Retroalimentación
+
+¿Encontraste un error, información desactualizada o algo que no estaba claro?
+
+Escríbenos a **[arturogomezgz04@gmail.com](mailto:arturogomezgz04@gmail.com)** con el asunto `[Kairo Docs]` y el nombre de la página. Toda retroalimentación se revisa con el siguiente ciclo de release.
+
+> [!NOTE]
+> Las analíticas de búsqueda no están disponibles en GitHub Wiki. Si notas que falta documentación sobre un tema específico, inclúyelo en tu mensaje — es la forma más directa de que llegue al backlog de docs.
+
+---
+
+## Mantenimiento de esta guía
+
+| Campo | Valor |
+|---|---|
+| **Owner** | Arturo Gómez |
+| **Ciclo de revisión** | Con cada release (actualmente: cada sprint) |
+| **Última revisión** | v1.1.0 — 2026-05-25 |
+| **Próxima revisión programada** | Al publicar v1.2.0 |
+
+Esta guía se audita con cada release para verificar que los procedimientos, capturas y referencias sigan siendo válidos. Las páginas marcadas como desactualizadas se archivan, no se eliminan, para preservar el historial.
+
+> [!TIP]
+> Si agregas imágenes o diagramas a cualquier página de esta Wiki, incluye siempre texto alternativo descriptivo en el markdown: `![Descripción de la imagen](url)`. Esto garantiza accesibilidad para lectores de pantalla y herramientas de indexación.

@@ -16,7 +16,8 @@ Ve al portal web y haz clic en **Registrarse**. Completa los siguientes campos:
 
 Una vez registrado, el sistema te redirige automáticamente a **Mis Proyectos**.
 
-> ⚠️ Las sesiones duran **24 horas**. Al expirar, serás redirigido al login automáticamente.
+> [!WARNING]
+> Las sesiones duran **24 horas**. Al expirar, serás redirigido al login automáticamente.
 
 ---
 
@@ -29,7 +30,8 @@ Desde la pantalla **Mis Proyectos**, haz clic en **Crear proyecto** e ingresa:
 
 Al crear el proyecto, quedas asignado automáticamente como su **manager**.
 
-> 💡 Un usuario puede ser manager en un proyecto y miembro en otro. Los permisos son por proyecto, no globales. Ver [Permisos y Roles](Permisos-y-Roles).
+> [!TIP]
+> Un usuario puede ser manager en un proyecto y miembro en otro. Los permisos son por proyecto, no globales. Ver [Permisos y Roles](Permisos-y-Roles).
 
 ---
 
@@ -39,7 +41,8 @@ Si trabajarás con otras personas, ve a la sección **Miembros** del proyecto (a
 
 Haz clic en **Agregar miembro** e ingresa el email del usuario registrado. El miembro ganará acceso al proyecto de inmediato.
 
-> ⚠️ Solo el manager puede agregar y remover miembros.
+> [!WARNING]
+> Solo el manager puede agregar y remover miembros.
 
 ---
 
@@ -56,7 +59,8 @@ Si quieres gestionar tareas desde Telegram, debes vincular tu cuenta una sola ve
 
 A partir de ese momento, puedes usar todos los comandos del bot y recibir notificaciones automáticas de sprints y tareas.
 
-> ⚠️ El comando `/login` es el único que maneja credenciales directamente en el chat. Úsalo solo en una conversación privada con el bot, nunca en grupos.
+> [!WARNING]
+> El comando `/login` es el único que maneja credenciales directamente en el chat. Úsalo solo en una conversación privada con el bot, nunca en grupos.
 
 ---
 
@@ -89,7 +93,8 @@ Los miembros pueden cambiar el estado de sus tareas asignadas:
 - `IN_PROGRESS` → `BLOCKED` (tarea bloqueada)
 - `IN_PROGRESS` → `DONE` (tarea completada)
 
-> ⚠️ Al marcar una tarea como **DONE**, el sistema requiere ingresar las **horas reales trabajadas**. Este dato alimenta las métricas del dashboard.
+> [!WARNING]
+> Al marcar una tarea como **DONE**, el sistema requiere ingresar las **horas reales trabajadas**. Este dato alimenta las métricas del dashboard.
 
 ### Paso 5 — Cerrar el sprint
 Al finalizar el período, el manager cierra el sprint desde la sección **Sprints**. Las tareas del sprint quedan en modo de solo lectura. El backlog y otros sprints no se ven afectados.
