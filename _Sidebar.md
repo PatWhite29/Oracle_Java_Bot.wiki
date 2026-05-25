@@ -1,6 +1,7 @@
 ## Kairo
 
-**[Inicio](Home)**
+**[Inicio](Home)**  
+**[Guía de Usuario](User-Guide)**
 
 ---
 
