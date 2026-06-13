@@ -1,6 +1,6 @@
 # Guía de Usuario — Kairo
 
-> **Versión:** v1.1.0 &nbsp;|&nbsp; **Fecha:** 2026-05-25 &nbsp;|&nbsp; **Audiencia:** Desarrolladores y Project Managers  
+> **Versión:** v1.2.0 &nbsp;|&nbsp; **Fecha:** 2026-06-13 &nbsp;|&nbsp; **Audiencia:** Desarrolladores y Project Managers  
 > **Plataforma:** Portal Web (navegador moderno) · Bot de Telegram · API REST  
 > **Compatibilidad:** Chrome 110+, Firefox 110+, Safari 16+, Edge 110+
 
@@ -326,8 +326,8 @@ Escríbenos a **[arturogomezgz04@gmail.com](mailto:arturogomezgz04@gmail.com)** 
 |---|---|
 | **Owner** | Arturo Gómez |
 | **Ciclo de revisión** | Con cada release (actualmente: cada sprint) |
-| **Última revisión** | v1.1.0 — 2026-05-25 |
-| **Próxima revisión programada** | Al publicar v1.2.0 |
+| **Última revisión** | v1.2.0 — 2026-06-13 |
+| **Próxima revisión programada** | Al publicar v1.3.0 |
 
 Esta guía se audita con cada release para verificar que los procedimientos, capturas y referencias sigan siendo válidos. Las páginas marcadas como desactualizadas se archivan, no se eliminan, para preservar el historial.
 
